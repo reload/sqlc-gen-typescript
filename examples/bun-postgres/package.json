@@ -9,6 +9,6 @@
     "typescript": "^5.0.0"
   },
   "dependencies": {
-    "postgres": "^3.4.3"
+    "postgres": "^4.1.1"
   }
 }
