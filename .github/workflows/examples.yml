@@ -6,7 +6,7 @@ on:
   pull_request:
 jobs:
   bun-mysql:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       matrix:
         include:
@@ -33,7 +33,7 @@ jobs:
         DATABASE_URL: mysql://root:@localhost:3306/mysql
 
   bun-postgresql:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       matrix:
         include:
@@ -65,7 +65,7 @@ jobs:
         DATABASE_URL: ${{ steps.postgres.outputs.connection-uri }}?sslmode=disable
 
   node-mysql:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       matrix:
         include:
@@ -92,7 +92,7 @@ jobs:
         DATABASE_URL: mysql://root:@localhost:3306/mysql
 
   node-postgresql:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       matrix:
         include:
