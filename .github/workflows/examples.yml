@@ -22,7 +22,7 @@ jobs:
         bun-version: latest
     - uses: shogo82148/actions-setup-mysql@v1
       with:
-        mysql-version: "8.1"
+        mysql-version: "8.4"
     - run: bun install
       working-directory: ${{ matrix.dir }}
     - run: mysql --user="root" --database="mysql" < schema.sql
@@ -79,7 +79,7 @@ jobs:
     - uses: actions/setup-node@v7
     - uses: shogo82148/actions-setup-mysql@v1
       with:
-        mysql-version: "8.1"
+        mysql-version: "8.4"
     - run: npm install
       working-directory: ${{ matrix.dir }}
     - run: npx tsc
